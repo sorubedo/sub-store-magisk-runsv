@@ -1,6 +1,6 @@
 {
-  "version": "2.44.33-r3.a8ac620d49a1",
-  "versionCode": 218095267,
-  "zipUrl": "https://github.com/sorubedo/sub-store-magisk-runsv/releases/download/v2.44.33-r3.a8ac620d49a1/sub-store-runsv-2.44.33-r3.a8ac620d49a1-arm64-v8a.zip",
+  "version": "2.44.35-r3.f24453809a9e",
+  "versionCode": 218184147,
+  "zipUrl": "https://github.com/sorubedo/sub-store-magisk-runsv/releases/download/v2.44.35-r3.f24453809a9e/sub-store-runsv-2.44.35-r3.f24453809a9e-arm64-v8a.zip",
   "changelog": "https://raw.githubusercontent.com/sorubedo/sub-store-magisk-runsv/main/update/stable/changelog.md"
 }
