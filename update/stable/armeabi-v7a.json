@@ -1,6 +1,6 @@
 {
-  "version": "2.44.39-r3.25c92f973eff",
-  "versionCode": 218505870,
-  "zipUrl": "https://github.com/sorubedo/sub-store-magisk-runsv/releases/download/v2.44.39-r3.25c92f973eff/sub-store-runsv-2.44.39-r3.25c92f973eff-armeabi-v7a.zip",
+  "version": "2.44.40-r3.2aa1710607f7",
+  "versionCode": 218615283,
+  "zipUrl": "https://github.com/sorubedo/sub-store-magisk-runsv/releases/download/v2.44.40-r3.2aa1710607f7/sub-store-runsv-2.44.40-r3.2aa1710607f7-armeabi-v7a.zip",
   "changelog": "https://raw.githubusercontent.com/sorubedo/sub-store-magisk-runsv/main/update/stable/changelog.md"
 }
