@@ -1,7 +1,7 @@
-# Sub-Store 2.45.0-r3.e6ea324d3cb4
+# Sub-Store 2.46.0-r3.9c446d4240b3
 
-- Backend: 2.45.0
-- Frontend: 2.34.6
+- Backend: 2.46.0
+- Frontend: 2.35.0
 - Android Node.js LTS: 24.24.0-1 (Termux nodejs-lts)
 - Channel: stable
 
@@ -16,8 +16,8 @@ Each ZIP contains one ABI: arm64-v8a, armeabi-v7a, x86_64 or x86.
 The release ID covers backend, frontend, Node, dependency checksums and module revision.
 
 ```text
-4f24b4424e0e524342bc730e92565e204beaa10b9ba8124d0767b0e72e328a8f  sub-store-runsv-2.45.0-r3.e6ea324d3cb4-arm64-v8a.zip
-666e5c20c9d89231635d541060503789f700c3a257facb0b980a1ae987dc47c0  sub-store-runsv-2.45.0-r3.e6ea324d3cb4-armeabi-v7a.zip
-8aefcf113c732bdbfc2c49ed9e9e21d325b05733f45d16f9ffb668787252b4f9  sub-store-runsv-2.45.0-r3.e6ea324d3cb4-x86_64.zip
-1f5993d156e9ca1be92e3587161f418ba03b4eb454738f24ac5344d08f4ca05b  sub-store-runsv-2.45.0-r3.e6ea324d3cb4-x86.zip
+6b036140945e143365ae16580616149234dfaf90657b6e1f05c9ef238fcdc6a7  sub-store-runsv-2.46.0-r3.9c446d4240b3-arm64-v8a.zip
+bf38466612456f30b08d26378ad81dcb727e70689d5a3401bc650b1a4f940553  sub-store-runsv-2.46.0-r3.9c446d4240b3-armeabi-v7a.zip
+4109b90c7e963566c09b56c5331aca2dc53c9fb6745bfa140d5a578e89ae9733  sub-store-runsv-2.46.0-r3.9c446d4240b3-x86_64.zip
+7d87fb6f01670819181b0d4dd5d51f5368cee1670ae31e08e6676fbe18d487b6  sub-store-runsv-2.46.0-r3.9c446d4240b3-x86.zip
 ```
